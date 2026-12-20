@@ -1,0 +1,14 @@
+{
+  "Seasonal naive (last week)": {
+    "MAE": 223.9,
+    "MAPE_%": 17.12
+  },
+  "Seasonal naive (last year)": {
+    "MAE": 172.1,
+    "MAPE_%": 12.65
+  },
+  "Gradient Boosting": {
+    "MAE": 163.9,
+    "MAPE_%": 12.27
+  }
+}
